@@ -19,7 +19,7 @@ app.add_middleware(
 
 STABILITYAPIKEY = os.getenv("STABILITYAPIKEY")
 
-# Default Stability Video Endpoint
+# Stability Video Endpoint
 STABILITYVIDEOURL = "https://api.stability.ai/v2beta/stable-video/generate/core"
 
 
